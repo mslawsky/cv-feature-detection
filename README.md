@@ -1,5 +1,5 @@
 
-# <img src="cockatiel_emoji_64.png" width="42" align="center"> When Computer Vision Models Learn to Cheat
+# When Computer Vision Models Learn to Cheat <img src="cockatiel_emoji_64.png" width="42" align="center">
 
 ### Investigating Shortcut Learning, Feature Detection, and Preprocessing Artifacts with Grad-CAM
 
@@ -11,7 +11,7 @@
 
 > What happens when a computer vision model learns to exploit the background instead of recognizing the subject?
 
-## 📌 Project Overview
+## Project Overview 📌
 
 Computer vision models learn to identify visual patterns that are predictive of class labels. However, these patterns are not necessarily relevant to the intended classification task.
 
@@ -29,7 +29,7 @@ The birds provide a practical classification problem through which to investigat
 
 ---
 
-## 🔬 Research Question
+## Research Question 🔬
 
 Can removing irrelevant visual features prevent shortcut learning, or does preprocessing simply introduce new shortcuts?
 
@@ -47,7 +47,7 @@ The same photograph is correctly classified across all three experimental condit
 
 ---
 
-## 👁️ Computer Vision Fundamentals
+## Computer Vision Fundamentals 👁️
 
 ### What Is a Visual Feature? 🖼️
 
@@ -86,7 +86,7 @@ These associations may produce accurate predictions within a dataset while faili
 
 ---
 
-## 📁 Dataset and Model
+## Dataset and Model 📁
 
 The dataset consists of 84 original photographs.
 
@@ -111,7 +111,7 @@ The experiments incorporate:
 
 ---
 
-## 🌡️ Investigating Shortcuts with Grad-CAM
+## Investigating Shortcuts with Grad-CAM 🌡️
 
 Gradient-weighted Class Activation Mapping (Grad-CAM) generates spatial heatmaps highlighting regions that contribute positively to a class prediction.
 
@@ -130,7 +130,7 @@ It identifies influential spatial regions rather than explicitly identifying ind
 
 ---
 
-## 🧪 Baseline: Learning Background Features
+## Baseline: Learning Background Features 🧪
 
 ### Observation
 
@@ -184,7 +184,7 @@ What happens if the background is removed?
 
 ---
 
-## ✂️ Intermediate Step: Object Detection and Cropping
+## Intermediate Step: Object Detection and Cropping ✂️
 
 YOLOv8 object detection is used to restrict photographs to bird-focused regions.
 
@@ -198,7 +198,7 @@ This motivates the use of pixel-level segmentation.
 
 ---
 
-## 🧪 Trial 2: Removing the Background
+## Trial 2: Removing the Background 🧪
 
 ### Hypothesis 2 (H2)
 
@@ -257,7 +257,7 @@ What happens if human-associated features are specifically removed instead of ap
 
 ---
 
-## 🧪 Trial 3: Removing Human Features
+## Trial 3: Removing Human Features 🧪
 
 ### Hypothesis 3 (H3)
 
@@ -317,7 +317,7 @@ The model may have replaced one shortcut with another.
 
 ---
 
-## 📊 Comparative Results
+## Comparative Results 📊
 
 | Experiment | Accuracy | Typo Recall | Potential Shortcut |
 |---|---:|---:|---|
@@ -344,7 +344,7 @@ This raises a fundamental question:
 
 ---
 
-## 🔮 Future Investigation: Testing Preprocessing Artifacts
+## Future Investigation: Testing Preprocessing Artifacts 🔮
 
 The Grad-CAM visualizations motivate additional hypotheses regarding the visual features exploited by the classifier.
 
@@ -362,7 +362,7 @@ These controlled experiments could help determine whether classification perform
 
 ---
 
-## 💡 Key Findings
+## Key Findings 💡
 
 ### 1. Predictive Features Are Not Necessarily Relevant Features
 
@@ -386,7 +386,7 @@ Grad-CAM helps identify potential shortcut learning and formulate hypotheses for
 
 ---
 
-## ⚠️ Limitations
+## Limitations ⚠️
 
 This is an exploratory investigation using a small dataset and a repeatedly evaluated 17-image validation set.
 
@@ -407,7 +407,7 @@ The suspected silhouette and contrast-based shortcuts require additional control
 
 ---
 
-## 🛠️ Technical Skills Demonstrated
+## Technical Skills Demonstrated 🛠️
 
 - Computer vision pipelines
 - Digital image representation
@@ -425,7 +425,7 @@ The suspected silhouette and contrast-based shortcuts require additional control
 
 ---
 
-## 💻 Project Files
+## Project Files 💻
 
 - [Jupyter Notebook](Cockatiel_Classifier.ipynb)
 - [Python Source Export](cockatiel_classifier.py)
