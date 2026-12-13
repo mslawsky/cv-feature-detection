@@ -1,5 +1,5 @@
 
-# <img src="cockatiel_emoji_64.png" width="42" align="center"> When Computer Vision Models Learn to Cheat
+# <img src="cockatiel_emoji_64.png" width="32" align="center"> When Computer Vision Models Learn to Cheat
 
 ### Investigating Shortcut Learning, Feature Detection, and Preprocessing Artifacts with Grad-CAM
 
